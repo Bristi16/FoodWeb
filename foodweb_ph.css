@@ -1,0 +1,80 @@
+.navbar{
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.navbar ul li a{
+    padding: 0px 0px;
+    margin: 2px 5px;
+    padding-bottom: 8px;
+    font-size: 11px;
+}
+.navbar img{
+    width: 42px;
+}
+#home{
+    height: 392px;
+    padding: 3px 12px;
+}
+#home::before{
+    height: 480px;
+}
+#home .primary{
+    font-size: 1.3rem;
+}
+#home p{
+    font-size: 1rem;
+    padding: 0px 16px;
+}
+.btn{
+    font-size: 12px;
+    padding: 2px 3px;
+}
+#service_box{
+    flex-direction: column;
+}
+#service_box img{
+    width: 150px;
+    height: 150px;
+}
+#service_box h2{
+    font-size: 1rem;
+}
+#service_box p{
+    font-size: 10px;
+}
+#service_box .box{
+    margin: 5px 44px;
+    padding: 10px 10px;
+}
+#service h1{
+    font-size: 1.7rem;
+}
+#client_box{
+    flex-wrap: wrap;
+}
+#client img{
+    width: 55px;
+    height: auto;
+}
+#client h1{
+    font-size: 1.7rem;
+}
+#contact h1{
+    font-size: 1.7rem;
+}
+#contact_box{
+    flex-wrap: wrap;
+}
+#contact_box input, 
+#contact_box textarea{
+    width: 100%;
+    padding: 2px;
+    font-size: 9px;
+}
+#contact_box .box{
+    margin: 0px;
+    padding: 0px;
+}
+footer{
+    font-size: 10px;
+}
